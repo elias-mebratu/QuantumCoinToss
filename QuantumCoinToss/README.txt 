@@ -1,0 +1,58 @@
+===========================================
+QuantumCoinToss.java
+By: Elias Mebratu
+===========================================
+
+Purpose:
+---------
+This program simulates a quantum coin toss an experiment that models how a qubit behaves in superposition
+and collapses into one of two possible states (|0⟩ or |1⟩) when measured. 
+
+It demonstrates the fundamental randomness in quantum mechanics using Java's Random class.
+
+How It Works:
+-------------
+1. The program uses java.util.Random to simulate the inherent randomness of a qubit.
+2. Each time the qubit is "measured," a random number between 0.0 and 1.0 is generated.
+3. If the number is less than 0.5, the qubit collapses to |0⟩.
+   Otherwise, it collapses to |1⟩.
+4. The process repeats several times (based on the number of trials(15)).
+5. The program counts how many times each state appears.
+6. It then calculates the experimental probabilities and prints them with two decimal precision.
+
+How to Run:
+-----------
+1. Open a terminal.
+2. Go to the folder with QuantumCoinToss.java.
+3. Compile: javac QuantumCoinToss.java
+4. Run:java QuantumCoinToss
+
+
+Sample Output:
+---------------
+Quantum Coin Toss Simulation:
+---------------------------------------------
+Measurement  1 : |0⟩ collapse to zero state
+Measurement  2 : |1⟩ collapse to one state
+Measurement  3 : |0⟩ collapse to zero state
+...
+---------------------------------------------
+|0⟩ outcomes: 7
+|1⟩ outcomes: 8
+Approx probability of |0⟩: 0.47
+Approx probability of |1⟩: 0.53
+
+→ Each measurement represents a qubit collapsing randomly to 0 or 1.
+
+What I Learned:
+----------------
+- How randomness in programming can model quantum measurement.
+- How to use Java classes, methods, loops, and conditional statements.
+- How probabilities emerge from many random trials.
+
+Possible Future Improvements:
+-----------------------------
+- Add user input for number of trials.
+- Visualize results as a simple chart.
+- Simulate biased qubits (e.g., 70% chance of |0⟩).
+- Extend to simulate multi-qubit systems.
